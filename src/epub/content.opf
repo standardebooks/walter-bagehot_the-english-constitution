@@ -65,8 +65,8 @@
 		<link href="https://en.wikipedia.org/wiki/George_Hayter" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n86048723.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Online Library of Liberty</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Online Library of Liberty</meta>
+		<dc:contributor id="transcriber-1">The Online Library of Liberty</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Online Library of Liberty, The</meta>
 		<link href="https://oll.libertyfund.org/" refines="#transcriber-1" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">David Reimer</dc:contributor>
